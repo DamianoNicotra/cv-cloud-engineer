@@ -1,0 +1,342 @@
+/*fonti*/
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;300;400;600;700&family=Yellowtail&display=swap');
+*{
+    font-family: "Titillium Web";
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/*sezione iniziale*/
+.inizio{
+    background: linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.3)),
+    url("fotosfondosbagliata.jpg");
+    width: 1500px;
+    background-size: cover;
+    background-position: center center;
+    color: #fff;
+}
+
+.inizio .sezione-contenuto{
+    max-width: 100px;
+    margin: auto;
+    text-align: center;
+    padding: 0 10px;
+}
+.inizio .sezione-contenuto header nav{
+    position: fixed;
+    margin-left: 60px;
+    background-color: aquamarine;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    z-index: 99;
+    display: none;
+}
+.inizio .sezione-contenuto header nav a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.inizio .sezione-contenuto header .logo{
+    font-weight: bold;
+    font-size: 2.5rem;
+    font-family: "yellowtail";
+    text-shadow: 0 0 35px #fff;
+}
+.inizio .sezione-contenuto header .logo .color{
+    color: aquamarine;
+    font-family: "yellowtail";
+}
+/*.inizio .sezione-contenuto header .nav-bar{
+    position: relative;
+    left: auto;
+    background-color: aquamarine;
+    font-size: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 10%;
+    line-height: 50px;
+    cursor: pointer;
+    transition: .3s;
+}*/
+.inizio .sezione-contenuto header .nav-bar:hover{
+    box-shadow: 0 0 35px #fff;
+}
+.inizio .sezione-contenuto .info{
+    padding-bottom: 130px;
+}
+.inizio .sezione-contenuto .info h1{
+    font-size: 3rem;
+    letter-spacing: 5px;
+}
+.inizio .sezione-contenuto .info h2{
+    font-weight: normal;
+    font-size: 20px;
+    margin-top: -10px;
+    letter-spacing: 2px;
+}
+.inizio .sezione-contenuto .info .redes{
+    margin: 20px 0;
+}
+.inizio .sezione-contenuto .info .redes a{
+    display: inline-block;
+    text-decoration: none;
+    background-color: #000;
+    color: aquamarine;
+    border: 1px solid aquamarine;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    margin: 0 5px;
+    transition: .3s;
+}
+.inizio .sezione-contenuto .info .redes a:hover{
+    color: #fff;
+    background-color: aquamarine;
+    box-shadow: 0 0 20px #fff;
+
+}
+.inizio .sezione-contenuto .foto{
+    position: relative;
+}
+.inizio .sezione-contenuto .foto img{
+    max-width: 200px;
+    border-radius: 20%;
+    border: 5px solid aquamarine;
+    position: absolute;
+    left: 50%;
+    top: -100px;
+    transform: translateX(-50%);
+}
+/*spakkiscritturagenerale*/
+.titolo-sezione{
+    font-family: "yellowtail";
+    font-size: 1.5rem;
+}
+/*sezione su di me*/
+.sudime{
+    background-color: #e6e6e6;
+    padding: 140px 0 100px 0;
+    text-align: center;
+}
+.sudime .sezione-contenuto{
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 10px;
+}
+.sudime .sezione-contenuto h3{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.sudime .sezione-contenuto .speciale{
+    color: aquamarine;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.sudime .sezione-contenuto p{
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+}
+.sudime .sezione-contenuto .fila{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+.sudime .sezione-contenuto .fila .col{
+    width: 30%;
+}
+.sudime .sezione-contenuto .fila .col i{
+    color: aquamarine;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 2px solid aquamarine;
+    line-height: 40px;
+    border-radius: 50%;
+}
+.sudime .sezione-contenuto .fila .col span{
+    display: block;
+    font-weight: bold;
+    margin: 8px 0;
+}
+/*sezione skills*/
+.skills{
+    padding: 80px 0 100px 0;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,.3) rgba(0,0,0,.3));
+ 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    
+}
+.skills .sezione-contenuto{
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 10px;
+    
+}
+.skills .sezione-contenuto h3{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.skills .sezione-contenuto .fila{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.skills .sezione-contenuto .fila .col{
+    width: 47%;
+    text-align: left;
+}
+.skills .sezione-contenuto .fila .col .cont-barra{
+    display: flex;
+    align-items: center;
+}
+.skills .sezione-contenuto .barra{
+    display: flex;
+    border: 1px solid aquamarine;
+    padding: 2px;
+    border-radius: 3px;
+    margin-right: 10px;
+}
+.skills .sezione-contenuto .barra .e{
+    background-color: #363636;
+    width: 20px;
+    height: 30px;
+    margin-right: 2px;
+}
+/*sezione resume*/
+.resume{
+    background-color: #e6e6e6;
+    padding: 140px 0 100px 0;
+    text-align: center;
+}
+.resume .sezione-contenuto{
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 10px;
+}
+.resume .sezione-contenuto h3{
+    text-transform: uppercase;
+    font-size: 30px
+}
+.resume .sezione-contenuto .info{
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.resume .sezione-contenuto .info .col{
+    width: 45%;
+}
+.resume .sezione-contenuto .info .col .titolo{
+    display: inline-block;
+    color: aquamarine;
+    font-weight: bold;
+    border: 2px solid aquamarine;
+    padding: 10px;
+
+}
+.resume .sezione-contenuto .info .col table{
+    margin-top: 30px;
+    border-collapse: collapse;
+}
+.resume .sezione-contenuto .info .col table .data{
+    width: 40%;
+    border-bottom: 1px solid #bab9b9;
+}
+.resume .sezione-contenuto .info .col table h4{
+    margin-top: 10px;
+}
+.resume .sezione-contenuto .info .col table h3{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.resume .sezione-contenuto .info .col table p{
+    font-size: 14px;
+}
+.resume .sezione-contenuto .info .col table .promedio{
+    display: block;
+    color: aquamarine;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.resume .sezione-contenuto .info .col table .description{
+    border-left: 1px solid #bab9b9;
+    padding-left: 20px;
+}
+
+/*sezione contact*/
+.contacts{
+    background-color: #202020;
+    padding: 140px 0 100px 0;
+    color: #e6e6e6;
+    text-align: center;
+}
+.contacts .sezione-contenuto{
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 10px;
+}
+.contacts .sezione-contenuto h3{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+.contacts .sezione-contenuto .fila{
+    display: flex;
+    justify-content: space-around;
+}
+.contacts .sezione-contenuto .fila .col{
+    margin-top: 50px;
+}
+.contacts .sezione-contenuto .fila .col h2{
+    color: aquamarine;
+}
+
+/*schermo*/
+@media screen and (max-width:800px){
+    .habilidades .sezione-contenuto .fila{
+        display: block;
+    }
+    .habilidades .sezione-contenuto .fila .col{
+        width: 100%;
+        text-align: center;
+    }
+    .habilidades .sezione-contenuto .fila .col .cont-barra{
+        justify-content: center;
+    }
+    .sudime .sezione-contenuto .fila{
+        display: block;
+    }
+    .sudime .sezione-contenuto .fila .col{
+        width: 80%;
+        margin: auto;
+        margin-top: 20%;
+    }
+    .resume .sezione-contenuto .info{
+        display: block;
+    }
+    .resume .sezione-contenuto .info .col{
+        width: 90%;
+        margin: auto;
+    }
+    .resume .sezione-contenuto .info .col .titolo{
+        display: block;
+        text-align: center;
+    }
+    .resume .sezione-contenuto .info .col table{
+        margin-top: 10%;
+        margin-bottom: 30%;
+    }
+    .contacts .sezione-contenuto .fila{
+        display: block;
+    }
+}
