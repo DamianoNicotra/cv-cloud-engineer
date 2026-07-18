@@ -1,52 +1,614 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Damiano Nicotra - Cloud Engineer CV</title>
     
-    <!-- Font Awesome (icone) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!-- Il tuo file CSS (corretto) -->
-    <link rel="stylesheet" href="stile.css" />
-    
-    <title>Curriculum Damiano Nicotra</title>
+    <style>
+        /* ========== CSS TUTTO INCLUSO ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Sezioni */
+        section {
+            padding: 80px 0;
+        }
+
+        .sezione-contenuto {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .color {
+            color: #00adb5;
+        }
+
+        .nav-bar {
+            display: none;
+            cursor: pointer;
+            font-size: 24px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: #00adb5;
+        }
+
+        /* Hero section */
+        .inizio {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .info h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .info h2 {
+            font-size: 24px;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        .redes a {
+            color: white;
+            font-size: 28px;
+            margin-right: 20px;
+            transition: transform 0.3s;
+            display: inline-block;
+        }
+
+        .redes a:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Titoli sezione */
+        .titolo-sezione {
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #00adb5;
+        }
+
+        /* About section */
+        .sudime {
+            background: #f8f9fa;
+        }
+
+        .speciale {
+            font-size: 18px;
+            font-style: italic;
+            text-align: center;
+            margin: 30px 0;
+            color: #666;
+        }
+
+        .fila {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .col {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .titolo-dettagli {
+            font-size: 20px;
+            font-weight: bold;
+            display: block;
+            margin: 15px 0 10px;
+        }
+
+        /* Skills section */
+        .skills {
+            background: white;
+        }
+
+        .cont-barra {
+            background: #e0e0e0;
+            border-radius: 25px;
+            overflow: hidden;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-right: 15px;
+        }
+
+        .barra {
+            background: linear-gradient(90deg, #00adb5, #00c9d2);
+            height: 30px;
+            border-radius: 25px;
+            transition: width 1s ease-in-out;
+            width: 0%;  /* Parte da 0% */
+        }
+
+        .cont-barra span {
+            margin-left: 15px;
+            font-weight: bold;
+            color: #00adb5;
+        }
+
+        /* Experience section */
+        .resume {
+            background: #f8f9fa;
+        }
+
+        .experience-table {
+            width: 100%;
+            margin-bottom: 40px;
+            border-collapse: collapse;
+        }
+
+        .experience-table td {
+            padding: 15px;
+            vertical-align: top;
+        }
+
+        .data {
+            width: 120px;
+            font-weight: bold;
+        }
+
+        .data h3 {
+            color: #00adb5;
+        }
+
+        .description {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .description strong {
+            color: #00adb5;
+        }
+
+        .experience-table h4 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .experience-table p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Contact section */
+        .contacts {
+            background: #2c3e50;
+            color: white;
+        }
+
+        .contacts .titolo-sezione {
+            color: white;
+        }
+
+        .contacts .fila .col {
+            text-align: center;
+        }
+
+        .contacts h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .info-contacts {
+            font-size: 18px;
+        }
+
+        .info-contacts a {
+            color: #00adb5;
+            text-decoration: none;
+        }
+
+        .info-contacts a:hover {
+            text-decoration: underline;
+        }
+
+        /* Foto */
+        .foto img {
+            max-width: 200px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-bar {
+                display: block;
+            }
+            
+            .nav {
+                display: none;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: white;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                flex-direction: column;
+                padding: 20px;
+                z-index: 100;
+            }
+            
+            .nav.show {
+                display: flex;
+            }
+            
+            .nav a {
+                display: block;
+                padding: 10px 0;
+            }
+            
+            .fila {
+                flex-direction: column;
+            }
+            
+            .info h1 {
+                font-size: 32px;
+            }
+            
+            .info h2 {
+                font-size: 18px;
+            }
+            
+            .data {
+                display: block;
+                width: 100%;
+            }
+            
+            .experience-table td {
+                display: block;
+            }
+        }
+    </style>
 </head>
 <body>
-
-    <!-- SEZIONE INIZIALE -->
+    <!-- Hero Section -->
     <section class="inizio" id="inizio">
         <div class="sezione-contenuto">
             <header>
-                <div class="nav-bar">
+                <div class="nav-bar" onclick="mostrarOcultarMenu()">
                     <i class="fa-solid fa-bars"></i>
                 </div>
                 <nav id="nav" class="nav">
-                    <a href="#inizio">Inizio</a>
-                    <a href="#sudime">Su di me</a>
-                    <a href="#competenze">Competenze</a>
-                    <a href="#contatti">Contatti</a>
+                    <a href="#inizio">Home</a>
+                    <a href="#sudime">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#resume">Experience</a>
+                    <a href="#contacts">Contact</a>
                 </nav>
+                <div class="logo">
+                    D<span class="color">N</span>
+                </div>      
             </header>
-            <!-- Qui puoi aggiungere il resto del contenuto della tua sezione iniziale -->
+            <div class="info">
+                <h1>DAMIANO NICOTRA</h1>
+                <h2>CLOUD ENGINEER | COMPUTER SCIENCE AI & ROBOTICS | IT SUPPORT SPECIALIST</h2>
+                <div class="redes">
+                    <a href="https://www.linkedin.com/in/damiano-nicotra-482678123/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+                </div>
+            </div>
+            <div class="foto">
+                <img src="https://via.placeholder.com/200x200?text=FOTO" alt="Damiano Nicotra">
+            </div>
         </div>
     </section>
 
-    <!-- SEZIONE SU DI ME -->
-    <section id="sudime">
-        <!-- Contenuto "Su di me" -->
+    <!-- About Section -->
+    <section class="sudime" id="sudime">
+        <div class="sezione-contenuto">
+            <h2 class="titolo-sezione">About Me</h2>
+            <h3>Personal Details</h3>
+
+            <p class="speciale">"Talent wins games, but teamwork and intelligence wins championships." - Michael Jordan</p>
+            
+            <p>Born in Catania (1988), I've always been passionate about technology. After completing my bachelor's degree, I moved abroad to explore the corporate tech world. I continuously strive to improve my skills and stay current with emerging technologies.</p>
+            
+            <div class="fila">
+                <div class="col">
+                    <i class="fa-solid fa-user"></i>
+                    <span class="titolo-dettagli">BIO</span>
+                    <p>Growing up with a Pentium 3 computer sparked my curiosity for technology. Throughout high school and university, I was the go-to person for fixing computer issues. I never stopped learning and improving my skills. My passion for problem-solving led me to pursue a career in cloud engineering.</p>
+                </div>
+                
+                <div class="col">
+                    <i class="fa-solid fa-code"></i>
+                    <span class="titolo-dettagli">Tech Skills</span>
+                    <p>C/C++ for linear algebra and matrix operations • SQL for database queries • Python with Kiwi framework for mobile development • Kotlin • HTML, CSS, JavaScript for web development • Infrastructure as Code with Terraform</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- SEZIONE COMPETENZE -->
-    <section id="competenze">
-        <!-- Contenuto "Competenze" -->
+    <!-- Skills Section - Barre INTERATTIVE -->
+    <section class="skills" id="skills">
+        <div class="sezione-contenuto">
+            <h2 class="titolo-sezione">Technical Skills</h2>
+            <h3>Cloud & Infrastructure</h3>
+
+            <div class="fila">
+                <div class="col">
+                    <span>TERRAFORM</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="terraform" data-width="90"></div>
+                        <span>Advanced</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <span>DOCKER</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="docker" data-width="75"></div>
+                        <span>Intermediate</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="fila">
+                <div class="col">
+                    <span>KUBERNETES</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="kubernetes" data-width="70"></div>
+                        <span>Intermediate</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <span>AWS</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="aws" data-width="85"></div>
+                        <span>Advanced</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="fila">
+                <div class="col">
+                    <span>AZURE</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="azure" data-width="95"></div>
+                        <span>Expert</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <span>GOOGLE CLOUD</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="gcp" data-width="80"></div>
+                        <span>Intermediate</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="fila">
+                <div class="col">
+                    <span>CI/CD PIPELINES</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="cicd" data-width="85"></div>
+                        <span>Advanced</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <span>LINUX/UNIX</span>
+                    <div class="cont-barra">
+                        <div class="barra" id="linux" data-width="90"></div>
+                        <span>Expert</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- SEZIONE CONTATTI -->
-    <section id="contatti">
-        <!-- Contenuto "Contatti" -->
+    <!-- Experience Section -->
+    <section class="resume" id="resume">
+        <div class="sezione-contenuto">
+            <h2 class="titolo-sezione">Work Experience</h2>
+            <h3>Professional Journey</h3>
+            
+            <div class="fila">
+                <div class="col">
+                    <span class="titolo-dettagli">Education</span>
+                    
+                    <table class="experience-table">
+                        <tr>
+                            <td class="data">
+                                <h3>2011 - 2025</h3>
+                            </td>
+                            <td class="description">
+                                Continuous learning has been my lifelong commitment. I've studied languages, programming languages, computer science, and robotics throughout my career. My passion for linear algebra and matrix operations drives my technical approach to problem-solving.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="data"></td>
+                            <td>
+                                <h4>Bachelor's Degree</h4>
+                                <p>University of Catania - Computer Science</p>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table class="experience-table">
+                        <tr>
+                            <td class="data">
+                                <h3>2018 - 2022</h3>
+                            </td>
+                            <td class="description">
+                                At Uber, I developed essential soft skills for customer interaction and problem-solving under pressure. This was my first experience in a multicultural environment. A significant achievement was successfully managing food delivery issues during the pandemic, ensuring customer satisfaction.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="data"></td>
+                            <td>
+                                <h4>Uber</h4>
+                                <p>IT Technical Support Specialist</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col">
+                    <span class="titolo-dettagli">Work Experience</span>
+                    
+                    <table class="experience-table">
+                        <tr>
+                            <td class="data">
+                                <h3>2022 - 2024</h3>
+                            </td>
+                            <td class="description">
+                                At Cognizant, I worked with an exceptional team and supportive leadership who helped me enhance my coding skills. 
+                                <strong>Key achievement:</strong> Successfully supported a deaf customer during a 2-hour meeting by providing detailed written instructions to resolve their website issues.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="data"></td>
+                            <td>
+                                <h4>Cognizant</h4>
+                                <p>Senior Process Executive - Technical Solutions for Google</p>
+                            </td>
+                        </tr>
+                    </tr>
+
+                    <table class="experience-table">
+                        <tr>
+                            <td class="data">
+                                <h3>2024 - Present</h3>
+                            </td>
+                            <td class="description">
+                                At LTIMindtree, I discovered my true passion for cloud engineering. This experience confirmed that cloud infrastructure — creating and orchestrating virtual machines, managing databases, storage, security, and networking — is exactly what I've been searching for throughout my career.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="data"></td>
+                            <td>
+                                <h4>LTIMindtree</h4>
+                                <p>Senior Engineer - Cloud & Infrastructure Management (Microsoft)</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
     </section>
 
+    <!-- Contact Section -->
+    <section class="contacts" id="contacts">
+        <div class="sezione-contenuto">
+            <h2 class="titolo-sezione">Get In Touch</h2>
+            <h3>Contact Information</h3>
+
+            <div class="fila">
+                <div class="col">
+                    <h2>
+                        <i class="fa-solid fa-phone"></i> Phone
+                    </h2>
+                    <span class="info-contacts">+39 345 414 0063</span>
+                </div>
+                <div class="col">
+                    <h2>
+                        <i class="fa-solid fa-envelope"></i> Email
+                    </h2>
+                    <span class="info-contacts">damianonicotra10@gmail.com</span>
+                </div>
+                <div class="col">
+                    <h2>
+                        <i class="fa-solid fa-globe"></i> LinkedIn
+                    </h2>
+                    <span class="info-contacts">
+                        <a href="https://www.linkedin.com/in/damiano-nicotra-482678123/" target="_blank">
+                            linkedin.com/in/damiano-nicotra
+                        </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // ========== JAVASCRIPT TUTTO INCLUSO ==========
+        
+        // Menu mobile toggle
+        function mostrarOcultarMenu() {
+            const nav = document.getElementById('nav');
+            nav.classList.toggle('show');
+        }
+
+        // Chiudi menu quando si clicca su un link
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav').classList.remove('show');
+            });
+        });
+
+        // Smooth scroll per anchor link
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // INTERATTIVITÀ BARRE - Effetto caricamento come nella tua versione
+        window.addEventListener('load', function() {
+            // Seleziona tutte le barre
+            const barre = document.querySelectorAll('.barra');
+            
+            // Per ogni barra, prendi la percentuale da data-width e applicala
+            barre.forEach(barra => {
+                const percentuale = barra.getAttribute('data-width');
+                if (percentuale) {
+                    // Piccolo delay per effetto cascata
+                    setTimeout(() => {
+                        barra.style.width = percentuale + '%';
+                    }, 200);
+                }
+            });
+            
+            console.log('CV Ready - Barre animate!');
+        });
+    </script>
 </body>
 </html>
